@@ -1,0 +1,3 @@
+# Python dependencies for prepare.py
+aiohttp>=3.8.0
+aiofiles>=0.8.0
